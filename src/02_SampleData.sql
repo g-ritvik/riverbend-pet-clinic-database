@@ -6,7 +6,7 @@
    - Identity IDs are assigned in insert order (1, 2, 3, ...), so rows
      reference each other by those numbers. This only holds on an empty
      database, which 01_CreateTables.sql guarantees.
-   - Appointment dates are RELATIVE to the day you run the script
+   - Appointment dates are RELATIVE to the day the script has been executed
      (negative offset = days ago), so "today / next 6 days / last 30
      days / last 12 months" queries always have data to find.
    - Prices: ServiceTypes.ListPrice holds the CURRENT price. Services
